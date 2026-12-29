@@ -1,0 +1,3 @@
+interface:
+  display_name: "BDF QM/MM"
+  short_description: "BDF/QM-MM and bdfqmmm workflow assistant"

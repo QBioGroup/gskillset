@@ -1,0 +1,4 @@
+interface:
+  display_name: "BDF AutoTest"
+  short_description: "Run, configure, and diagnose the BDF Auto Test framework."
+  default_prompt: "Use the BDF AutoTest skill to configure the framework, run BDF regression workflows, compare reports, and diagnose build or test failures."

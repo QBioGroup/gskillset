@@ -1,0 +1,4 @@
+interface:
+  display_name: "BDF User"
+  short_description: "Write, inspect, and debug BDF and BDF/QM-MM workflows."
+  default_prompt: "Use $bdf-user to write or review a BDF or BDF/QM-MM input, assess QM-region boundaries, choose a maintained example, and diagnose setup or runtime issues."
