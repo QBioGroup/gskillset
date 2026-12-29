@@ -1,6 +1,6 @@
 # GSkillSet · 科研 Codex 技能集
 
-这是供学生在科研项目中复用的 Codex 技能集，涵盖 BDF 量子化学、Amber 膜体系、科学数据分析、文献检索、科研写作和汇报。每个技能放在 `skills/` 下的独立目录中，包含 `SKILL.md`，并按需附有参考资料、脚本或模板。
+这是供学生在科研项目中复用的 Codex 技能集，汇集在 Codex 和 ZCode 中使用及维护的技能，涵盖计算化学、分子模拟、科学计算调优、数据分析、文献检索和科研写作。每个技能放在 `skills/` 下的独立目录中，包含 `SKILL.md`，并按需附有参考资料、脚本或模板。
 
 ## 如何使用
 
@@ -42,6 +42,14 @@
 | [`bdf-autotest`](skills/bdf-autotest/SKILL.md) | 使用 BDF AutoTest 配置构建和回归测试，定位失败并比较测试报告。 |
 | [`bdf-qmmm`](skills/bdf-qmmm/SKILL.md) | 配置和检查 `bdfqmmm` 工作流，包括 QM 区域、边界原子及 Amber 拓扑。 |
 | [`amber-membrane-build-validation`](skills/amber-membrane-build-validation/SKILL.md) | 使用 Packmol-Memgen 和 LEaP 搭建膜蛋白体系，检查分子数、电荷、拓扑与周期盒。 |
+| [`multiwfn`](skills/multiwfn/SKILL.md) | 检查波函数与轨道，分析原子电荷和 ESP，验证 MK、CHELPG 和 RESP 拟合。 |
+| [`md-dev-handbook`](skills/md-dev-handbook/SKILL.md) | 设计和审查 MD/AIMD 代码，包括积分器、能量与梯度、QM 接口、重启和并行通信。 |
+
+### 高性能计算
+
+| 技能 | 适用任务 |
+| --- | --- |
+| [`huawei-hpc`](skills/huawei-hpc/SKILL.md) | 在鲲鹏 CPU 和昇腾 NPU 上移植科研应用，诊断 OpenMP/MPI、Ascend C 和推理性能。 |
 
 ### 数据分析与生物信息学
 
@@ -69,6 +77,8 @@
 
 ## 来源与更新
 
+- `multiwfn`、`md-dev-handbook` 和 `huawei-hpc` 来自 ZCode 的独立技能目录。学生版选用可迁移的工作流、示例和公开参考。昇腾与华为云的批量技能可按需从上游获取。[Ascend Agent Skills](https://gitcode.com/Ascend/agent-skills) · [HuaweiCloud DevKit](https://gitcode.com/huaweicloud/huaweicloud-devkit)
 - 科研工具和文献写作技能中，标有 `skill-author: K-Dense Inc.` 的条目来自 [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills)。这些条目保留了作者信息和各自的许可证。`anndata`、`scanpy` 与 `biopython` 的许可名称按上游技能元数据整理，许可文本分别来自 [AnnData](https://github.com/scverse/anndata/blob/main/LICENSE)、[Scanpy](https://github.com/scverse/scanpy/blob/main/LICENSE) 和 [Biopython](https://github.com/biopython/biopython/blob/master/LICENSE)。
 - `bdf-user` 的手册索引提供官方在线文档入口。实际输入语法请结合你的 BDF 版本和测试用例核对。[BDF 官方手册](https://bdf-manual.readthedocs.io/en/latest/)
 - 本仓库更新后，可在克隆目录运行 `git pull`，再将需要更新的技能复制到使用它的科研项目。维护共享版本时，应在本仓库的 `skills/` 中修改完整技能目录，并同步更新上面的技能列表。
+- 合并新技能前确认来源与分发许可，检查 `SKILL.md` 的 YAML、目录名、引用文件和脚本。共享版本应使用通用路径与示例，并排除真实凭据、私有日志、未公开项目资料和依赖本机目录的符号链接。[Agent Skills 规范](https://agentskills.io/specification)
