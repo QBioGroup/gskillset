@@ -2,14 +2,14 @@
 
 这是供学生在科研项目中复用的 Codex 技能集，汇集在 Codex 和 ZCode 中使用及维护的技能，涵盖计算化学、分子模拟、科学计算调优、数据分析、文献检索和科研写作。每个技能放在 `skills/` 下的独立目录中，包含 `SKILL.md`，并按需附有参考资料、脚本或模板。
 
-当前发布版本为 **0.1**。如需在课程或实验中统一使用同一版本，可从 [GitHub v0.1 发布页](https://github.com/happyputi/gskillset/releases/tag/v0.1) 获取。
+当前发布版本为 **0.1**。如需在课程或实验中统一使用同一版本，可从 [GitHub v0.1 发布页](https://github.com/QBioGroup/gskillset/releases/tag/v0.1) 获取。
 
 ## 如何使用
 
-1. 用有仓库读取权限的 GitHub 账户克隆本仓库。
+1. 在终端克隆本仓库。
 
    ```bash
-   git clone https://github.com/happyputi/gskillset.git
+   git clone https://github.com/QBioGroup/gskillset.git
    ```
 
 2. 将所需技能的**整个目录**复制到科研项目的 `.agents/skills/`。下面以 `bdf-user` 为例，把 `$PWD/my-research-project` 换成你的项目路径。源路径以刚执行 `git clone` 的目录为起点。
