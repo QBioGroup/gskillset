@@ -32,37 +32,51 @@
 
 可按技能中的说明配置运行环境。实际运行 BDF、BDF AutoTest、Amber 等工作流需要相应的软件和项目配置。Python 分析技能需要在项目环境中安装用到的包，部分数据库查询和制图脚本需要网络、API 凭据或额外工具。标有 `REVIEW` 的技能仍在试用，建议先用本地示例或小任务验证。[Codex 技能官方文档](https://developers.openai.com/codex/skills/)
 
-## 技能列表
+## 技能目录
 
-### 计算化学与分子模拟
+21 个技能按主要用途分为七类。每个技能在目录中列出一次，跨学科项目可以参考下方的任务组合。
+
+### 量子化学与量子生物学应用
+
+适用于研究生物分子局域电子结构、酶活性位点或光敏辅因子等问题。
 
 | 技能 | 适用任务 |
 | --- | --- |
 | [`bdf-user`](skills/bdf-user/SKILL.md) | 编写、检查和解读 BDF 输入，处理计算运行、收敛、重启和输出分析。 |
-| [`bdf-autotest`](skills/bdf-autotest/SKILL.md) | 使用 BDF AutoTest 配置构建和回归测试，定位失败并比较测试报告。 |
 | [`bdf-qmmm`](skills/bdf-qmmm/SKILL.md) | 配置和检查 `bdfqmmm` 工作流，包括 QM 区域、边界原子及 Amber 拓扑。 |
-| [`amber-membrane-build-validation`](skills/amber-membrane-build-validation/SKILL.md) | 使用 Packmol-Memgen 和 LEaP 搭建膜蛋白体系，检查分子数、电荷、拓扑与周期盒。 |
 | [`multiwfn`](skills/multiwfn/SKILL.md) | 检查波函数与轨道，分析原子电荷和 ESP，验证 MK、CHELPG 和 RESP 拟合。 |
+
+### 分子模拟与程序开发
+
+| 技能 | 适用任务 |
+| --- | --- |
+| [`amber-membrane-build-validation`](skills/amber-membrane-build-validation/SKILL.md) | 使用 Packmol-Memgen 和 LEaP 搭建膜蛋白体系，检查分子数、电荷、拓扑与周期盒。 |
 | [`md-dev-handbook`](skills/md-dev-handbook/SKILL.md) | 设计和审查 MD/AIMD 代码，包括积分器、能量与梯度、QM 接口、重启和并行通信。 |
 
-### 高性能计算
+### 高性能计算与回归测试
 
 | 技能 | 适用任务 |
 | --- | --- |
 | [`huawei-hpc`](skills/huawei-hpc/SKILL.md) | 在鲲鹏 CPU 和昇腾 NPU 上移植科研应用，诊断 OpenMP/MPI、Ascend C 和推理性能。 |
+| [`bdf-autotest`](skills/bdf-autotest/SKILL.md) | 使用 BDF AutoTest 配置构建和回归测试，定位失败并比较测试报告。 |
 
-### 数据分析与生物信息学
+### 生物信息学与单细胞分析
 
 | 技能 | 适用任务 |
 | --- | --- |
 | [`anndata`](skills/anndata/SKILL.md) | 读写 `.h5ad`，整理 AnnData 矩阵、样本注释和数据层。 |
 | [`scanpy`](skills/scanpy/SKILL.md) | 分析单细胞数据，包括质控、预处理、聚类、可视化和标记基因分析。 |
 | [`biopython`](skills/biopython/SKILL.md) | 处理生物序列、比对、结构、系统发育树和常用生物数据库记录。 |
+
+### 科研数据检索与统计分析
+
+| 技能 | 适用任务 |
+| --- | --- |
 | [`database-lookup`](skills/database-lookup/SKILL.md) | 按问题选择科学数据库，查询 API 并记录数据来源。 |
 | [`exploratory-data-analysis`](skills/exploratory-data-analysis/SKILL.md) | 对常见科研数据文件做格式识别、结构检查和质量概览。 |
 | [`statistical-analysis`](skills/statistical-analysis/SKILL.md) | 选择统计检验、检查假设并报告效应量和不确定性。 |
 
-### 文献、写作与科研汇报
+### 文献检索、研究设计与论文写作
 
 | 技能 | 适用任务 |
 | --- | --- |
@@ -71,9 +85,23 @@
 | [`hypothesis-generation`](skills/hypothesis-generation/SKILL.md) | 从观察与文献提出可检验的假设，并设计验证方案。 |
 | [`peer-review`](skills/peer-review/SKILL.md) | 从研究设计、统计、报告规范和可复现性等方面评审稿件。 |
 | [`scientific-writing`](skills/scientific-writing/SKILL.md) | 撰写或修改论文和科研报告，组织方法、结果、讨论与图表。 |
+
+### 科学制图与学术汇报
+
+| 技能 | 适用任务 |
+| --- | --- |
 | [`scientific-schematics`](skills/scientific-schematics/SKILL.md) | 制作实验流程图、系统结构图和原理示意图。 |
 | [`scientific-slides`](skills/scientific-slides/SKILL.md) | 组织组会、答辩及会议演示的内容，制作和检查科研幻灯片。 |
 | [`ppt-photo-restore`](skills/ppt-photo-restore/SKILL.md) | 校正拍摄或扫描得到的幻灯片图片，按顺序合成为易读的 PDF。 |
+
+### 按研究任务组合技能
+
+| 研究任务 | 技能组合 |
+| --- | --- |
+| 研究膜蛋白辅因子的电子结构 | 用 `amber-membrane-build-validation` 检查膜体系，再用 `bdf-qmmm` 定义局域 QM 区。获得兼容的波函数文件后，可用 `multiwfn` 分析轨道与电荷。 |
+| 在鲲鹏服务器上构建和调优 BDF | 用 `bdf-autotest` 建立构建和数值回归基线，用 `huawei-hpc` 定位性能瓶颈，改动后再跑回归测试。 |
+| 分析单细胞表达数据 | 用 `anndata` 核对矩阵与样本注释，用 `scanpy` 做质控和聚类，再按研究设计用 `statistical-analysis` 规划组间比较。 |
+| 从课题调研走到论文初稿 | 用 `literature-review` 整理证据，配合 `citation-management` 核验来源，用 `hypothesis-generation` 提出可检验的假设，再用 `scientific-writing` 组织稿件。 |
 
 ## 来源与更新
 
