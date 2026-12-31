@@ -60,7 +60,7 @@
 | 技能 | 适用任务 |
 | --- | --- |
 | [`huawei-hpc`](skills/huawei-hpc/SKILL.md) | 在鲲鹏 CPU 和昇腾 NPU 上移植科研应用，诊断 OpenMP/MPI、Ascend C 和推理性能。 |
-| [`huawei-gitcode-workflow`](skills/huawei-gitcode-workflow/SKILL.md) | 在 GitCode 协作开发华为 CANN 算子，组织 HiDevLab 环境检查、host/NPU 回归和 `msprof` 性能对照。 |
+| [`huawei-gitcode-workflow`](skills/huawei-gitcode-workflow/SKILL.md) | 在 GitCode 协作开发华为 CANN 算子，组织 host/NPU 回归和 `msprof` 性能对照，提交 PR 并排查 CI 门禁。 |
 | [`bdf-autotest`](skills/bdf-autotest/SKILL.md) | 使用 BDF AutoTest 配置构建和回归测试，定位失败并比较测试报告。 |
 
 ### 生物信息学与单细胞分析
