@@ -2,7 +2,7 @@
 
 这是供学生在科研项目中复用的 Codex 技能集，汇集在 Codex 和 ZCode 中使用及维护的技能，涵盖计算化学、分子模拟、科学计算调优、数据分析、文献检索和科研写作。每个技能放在 `skills/` 下的独立目录中，包含 `SKILL.md`，并按需附有参考资料、脚本或模板。
 
-当前发布版本为 **0.1**。如需在课程或实验中统一使用同一版本，可从 [GitHub v0.1 发布页](https://github.com/QBioGroup/gskillset/releases/tag/v0.1) 获取。
+当前发布版本为 **0.2**。如需在课程或实验中统一使用同一版本，可从 [GitHub v0.2 发布页](https://github.com/QBioGroup/gskillset/releases/tag/v0.2) 获取。
 
 ## 如何使用
 
@@ -36,7 +36,7 @@
 
 ## 技能目录
 
-21 个技能按主要用途分为七类。每个技能在目录中列出一次，跨学科项目可以参考下方的任务组合。
+22 个技能按主要用途分为七类。每个技能在目录中列出一次，跨学科项目可以参考下方的任务组合。
 
 ### 量子化学与量子生物学应用
 
@@ -60,6 +60,7 @@
 | 技能 | 适用任务 |
 | --- | --- |
 | [`huawei-hpc`](skills/huawei-hpc/SKILL.md) | 在鲲鹏 CPU 和昇腾 NPU 上移植科研应用，诊断 OpenMP/MPI、Ascend C 和推理性能。 |
+| [`huawei-gitcode-workflow`](skills/huawei-gitcode-workflow/SKILL.md) | 在 GitCode 协作开发华为 CANN 算子，组织 HiDevLab 环境检查、host/NPU 回归和 `msprof` 性能对照。 |
 | [`bdf-autotest`](skills/bdf-autotest/SKILL.md) | 使用 BDF AutoTest 配置构建和回归测试，定位失败并比较测试报告。 |
 
 ### 生物信息学与单细胞分析
@@ -107,7 +108,7 @@
 
 ## 来源与更新
 
-- `multiwfn`、`md-dev-handbook` 和 `huawei-hpc` 来自 ZCode 的独立技能目录。学生版选用可迁移的工作流、示例和公开参考。昇腾与华为云的批量技能可按需从上游获取。[Ascend Agent Skills](https://gitcode.com/Ascend/agent-skills) · [HuaweiCloud DevKit](https://gitcode.com/huaweicloud/huaweicloud-devkit)
+- `multiwfn`、`md-dev-handbook`、`huawei-hpc` 和 `huawei-gitcode-workflow` 来自 ZCode 的独立技能目录。学生版选用可迁移的工作流、示例和公开参考。昇腾与华为云的批量技能可按需从上游获取。[Ascend Agent Skills](https://gitcode.com/Ascend/agent-skills) · [HuaweiCloud DevKit](https://gitcode.com/huaweicloud/huaweicloud-devkit)
 - 科研工具和文献写作技能中，标有 `skill-author: K-Dense Inc.` 的条目来自 [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills)。这些条目保留了作者信息和各自的许可证。`anndata`、`scanpy` 与 `biopython` 的许可名称按上游技能元数据整理，许可文本分别来自 [AnnData](https://github.com/scverse/anndata/blob/main/LICENSE)、[Scanpy](https://github.com/scverse/scanpy/blob/main/LICENSE) 和 [Biopython](https://github.com/biopython/biopython/blob/master/LICENSE)。
 - `bdf-user` 的手册索引提供官方在线文档入口。实际输入语法请结合你的 BDF 版本和测试用例核对。[BDF 官方手册](https://bdf-manual.readthedocs.io/en/latest/)
 - 本仓库更新后，可在克隆目录运行 `git pull`，再将需要更新的技能复制到使用它的科研项目。维护共享版本时，应在本仓库的 `skills/` 中修改完整技能目录，并同步更新上面的技能列表。
